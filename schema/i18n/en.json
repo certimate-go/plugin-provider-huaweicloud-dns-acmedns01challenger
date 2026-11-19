@@ -1,0 +1,7 @@
+{
+  "plugin.huaweicloud-dns.name": "Huawei Cloud - DNS",
+  "plugin.huaweicloud-dns.description": "ACME DNS-01 via Huawei Cloud - DNS.",
+  "plugin.huaweicloud-dns.config.region.label": "Huawei Cloud region",
+  "plugin.huaweicloud-dns.config.region.tooltip": "For more information, see <a href=\"https://console-intl.huaweicloud.com/apiexplorer/#/endpoint/dns?locale=en-us\" target=\"_blank\">https://console-intl.huaweicloud.com/apiexplorer/#/endpoint/dns</a>",
+  "plugin.huaweicloud-dns.config.region.placeholder": "Please enter Huawei Cloud DNS region (e.g. cn-north-1)"
+}

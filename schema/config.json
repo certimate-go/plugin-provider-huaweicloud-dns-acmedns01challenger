@@ -1,0 +1,19 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "huaweicloud-dns",
+  "category": "apply",
+  "schema": {
+    "columns": [
+      {
+        "name": "region",
+        "valueType": "text",
+        "labelKey": "plugin.huaweicloud-dns.config.region.label",
+        "tooltipKey": "plugin.huaweicloud-dns.config.region.tooltip",
+        "tooltipHtml": true,
+        "placeholderKey": "plugin.huaweicloud-dns.config.region.placeholder",
+        "required": true,
+        "default": "cn-north-1"
+      }
+    ]
+  }
+}

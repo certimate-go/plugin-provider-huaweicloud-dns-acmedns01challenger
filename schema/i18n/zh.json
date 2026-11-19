@@ -1,0 +1,7 @@
+{
+  "plugin.huaweicloud-dns.name": "华为云 - 云解析 DNS",
+  "plugin.huaweicloud-dns.description": "通过 华为云 - 云解析 DNS 完成 ACME DNS-01 验证。",
+  "plugin.huaweicloud-dns.config.region.label": "华为云服务区域",
+  "plugin.huaweicloud-dns.config.region.tooltip": "这是什么？请参阅 <a href=\"https://console.huaweicloud.com/apiexplorer/#/endpoint/dns\" target=\"_blank\">https://console.huaweicloud.com/apiexplorer/#/endpoint/dns</a>",
+  "plugin.huaweicloud-dns.config.region.placeholder": "请输入华为云 DNS 服务区域（例如：cn-north-1）"
+}
