@@ -3,5 +3,15 @@
   "plugin.huaweicloud-dns.description": "通过 华为云 - 云解析 DNS 完成 ACME DNS-01 验证。",
   "plugin.huaweicloud-dns.config.region.label": "华为云服务区域",
   "plugin.huaweicloud-dns.config.region.tooltip": "这是什么？请参阅 <a href=\"https://console.huaweicloud.com/apiexplorer/#/endpoint/dns\" target=\"_blank\">https://console.huaweicloud.com/apiexplorer/#/endpoint/dns</a>",
-  "plugin.huaweicloud-dns.config.region.placeholder": "请输入华为云 DNS 服务区域（例如：cn-north-1）"
+  "plugin.huaweicloud-dns.config.region.placeholder": "请输入华为云 DNS 服务区域（例如：cn-north-1）",
+  "plugin.huaweicloud-dns.access.name": "华为云",
+  "plugin.huaweicloud-dns.access.accessKeyId.label": "华为云 AccessKeyID",
+  "plugin.huaweicloud-dns.access.accessKeyId.placeholder": "请输入华为云 AccessKeyID",
+  "plugin.huaweicloud-dns.access.accessKeyId.tooltip": "这是什么？请参阅 <a href=\"https://support.huaweicloud.com/usermanual-ca/ca_01_0003.html\" target=\"_blank\">https://support.huaweicloud.com/usermanual-ca/ca_01_0003.html</a>",
+  "plugin.huaweicloud-dns.access.secretAccessKey.label": "华为云 SecretAccessKey",
+  "plugin.huaweicloud-dns.access.secretAccessKey.placeholder": "请输入华为云 SecretAccessKey",
+  "plugin.huaweicloud-dns.access.secretAccessKey.tooltip": "这是什么？请参阅 <a href=\"https://support.huaweicloud.com/usermanual-ca/ca_01_0003.html\" target=\"_blank\">https://support.huaweicloud.com/usermanual-ca/ca_01_0003.html</a>",
+  "plugin.huaweicloud-dns.access.enterpriseProjectId.label": "华为云企业项目 ID（可选）",
+  "plugin.huaweicloud-dns.access.enterpriseProjectId.placeholder": "请输入华为云企业项目 ID",
+  "plugin.huaweicloud-dns.access.enterpriseProjectId.tooltip": "这是什么？请参阅 <a href=\"https://support.huaweicloud.com/usermanual-em/zh-cn_topic_0126101490.html\" target=\"_blank\">https://support.huaweicloud.com/usermanual-em/zh-cn_topic_0126101490.html</a>"
 }

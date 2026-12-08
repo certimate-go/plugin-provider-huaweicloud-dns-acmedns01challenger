@@ -1,0 +1,41 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "huaweicloud",
+  "category": "access",
+  "schema": {
+    "columns": [
+      {
+        "name": "accessKeyId",
+        "valueType": "text",
+        "labelKey": "plugin.huaweicloud-dns.access.accessKeyId.label",
+        "placeholderKey": "plugin.huaweicloud-dns.access.accessKeyId.placeholder",
+        "tooltipKey": "plugin.huaweicloud-dns.access.accessKeyId.tooltip",
+        "tooltipHtml": true,
+        "default": "",
+        "autoComplete": "new-password",
+        "required": true
+      },
+      {
+        "name": "secretAccessKey",
+        "valueType": "secret",
+        "labelKey": "plugin.huaweicloud-dns.access.secretAccessKey.label",
+        "placeholderKey": "plugin.huaweicloud-dns.access.secretAccessKey.placeholder",
+        "tooltipKey": "plugin.huaweicloud-dns.access.secretAccessKey.tooltip",
+        "tooltipHtml": true,
+        "default": "",
+        "secret": true,
+        "autoComplete": "new-password",
+        "required": true
+      },
+      {
+        "name": "enterpriseProjectId",
+        "valueType": "text",
+        "labelKey": "plugin.huaweicloud-dns.access.enterpriseProjectId.label",
+        "placeholderKey": "plugin.huaweicloud-dns.access.enterpriseProjectId.placeholder",
+        "tooltipKey": "plugin.huaweicloud-dns.access.enterpriseProjectId.tooltip",
+        "tooltipHtml": true,
+        "allowClear": true
+      }
+    ]
+  }
+}
