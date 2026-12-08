@@ -3,5 +3,15 @@
   "plugin.huaweicloud-dns.description": "ACME DNS-01 via Huawei Cloud - DNS.",
   "plugin.huaweicloud-dns.config.region.label": "Huawei Cloud region",
   "plugin.huaweicloud-dns.config.region.tooltip": "For more information, see <a href=\"https://console-intl.huaweicloud.com/apiexplorer/#/endpoint/dns?locale=en-us\" target=\"_blank\">https://console-intl.huaweicloud.com/apiexplorer/#/endpoint/dns</a>",
-  "plugin.huaweicloud-dns.config.region.placeholder": "Please enter Huawei Cloud DNS region (e.g. cn-north-1)"
+  "plugin.huaweicloud-dns.config.region.placeholder": "Please enter Huawei Cloud DNS region (e.g. cn-north-1)",
+  "plugin.huaweicloud-dns.access.name": "Huawei Cloud",
+  "plugin.huaweicloud-dns.access.accessKeyId.label": "Huawei Cloud AccessKeyID",
+  "plugin.huaweicloud-dns.access.accessKeyId.placeholder": "Please enter Huawei Cloud AccessKeyID",
+  "plugin.huaweicloud-dns.access.accessKeyId.tooltip": "For more information, see <a href=\"https://support.huaweicloud.com/intl/en-us/usermanual-ca/ca_01_0003.html\" target=\"_blank\">https://support.huaweicloud.com/intl/en-us/usermanual-ca/ca_01_0003.html</a>",
+  "plugin.huaweicloud-dns.access.secretAccessKey.label": "Huawei Cloud SecretAccessKey",
+  "plugin.huaweicloud-dns.access.secretAccessKey.placeholder": "Please enter Huawei Cloud SecretAccessKey",
+  "plugin.huaweicloud-dns.access.secretAccessKey.tooltip": "For more information, see <a href=\"https://support.huaweicloud.com/intl/en-us/usermanual-ca/ca_01_0003.html\" target=\"_blank\">https://support.huaweicloud.com/intl/en-us/usermanual-ca/ca_01_0003.html</a>",
+  "plugin.huaweicloud-dns.access.enterpriseProjectId.label": "Huawei Cloud enterprise project ID (Optional)",
+  "plugin.huaweicloud-dns.access.enterpriseProjectId.placeholder": "Please enter Huawei Cloud enterprise project ID",
+  "plugin.huaweicloud-dns.access.enterpriseProjectId.tooltip": "For more information, see <a href=\"https://support.huaweicloud.com/intl/en-us/usermanual-em/em_03_0000.html\" target=\"_blank\">https://support.huaweicloud.com/intl/en-us/usermanual-em/em_03_0000.html</a>"
 }

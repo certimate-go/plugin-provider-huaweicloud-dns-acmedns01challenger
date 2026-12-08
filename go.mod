@@ -6,6 +6,7 @@ require (
 	github.com/certimate-go/certimate v0.4.39-0.20261119031423-3ca654aab25d
 	github.com/go-acme/lego/v5 v5.6.0
 	github.com/hashicorp/go-plugin v1.8.0
+	github.com/huaweicloud/huaweicloud-sdk-go-v3 v0.1.220
 )
 
 require (
@@ -17,7 +18,6 @@ require (
 	github.com/golang/protobuf v1.5.4 // indirect
 	github.com/hashicorp/go-hclog v1.6.3 // indirect
 	github.com/hashicorp/yamux v0.1.2 // indirect
-	github.com/huaweicloud/huaweicloud-sdk-go-v3 v0.1.220 // indirect
 	github.com/json-iterator/go v1.1.13-0.20220915233716-71ac16282d12 // indirect
 	github.com/mattn/go-colorable v0.1.16 // indirect
 	github.com/mattn/go-isatty v0.0.24 // indirect
